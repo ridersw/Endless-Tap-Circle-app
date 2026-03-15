@@ -49,5 +49,5 @@ Current app behavior:
 Double-check in App Store Connect that:
 
 - privacy policy URL points to your hosted `privacy-policy.html`
-- support URL is real
+- support contact uses `techyeverythingteam@gmail.com` or your final support page
 - answers still match the shipped build

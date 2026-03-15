@@ -27,4 +27,4 @@ The app is a simple reflex game and does not knowingly collect personal informat
 
 ## Contact
 
-If you publish the app, replace this section with your support email or website.
+Support email: techyeverythingteam@gmail.com

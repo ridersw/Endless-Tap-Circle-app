@@ -33,11 +33,11 @@ tap,reflex,arcade,casual,reaction,endless,score,combo,quick,one touch
 
 ## Support URL
 
-Add your support website or contact page here.
+If you do not have a support website yet, use your GitHub repository URL and list the support email in the app description or support page.
 
 ## Privacy Policy URL
 
-Host the contents of `PRIVACY_POLICY.md` and place the public URL here.
+https://ridersw.github.io/Endless-Tap-Circle-app/privacy-policy.html
 
 ## Age Rating Guidance
 

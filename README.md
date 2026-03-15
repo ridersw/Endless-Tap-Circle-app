@@ -39,5 +39,6 @@ npm run android
 - Regenerate sound effects with `python3 scripts/generate_sounds.py`.
 - Privacy policy draft is in `PRIVACY_POLICY.md`.
 - Hosted privacy policy page is in `privacy-policy.html`.
+- Hosted support page is in `support.html`.
 - App Store privacy answer draft is in `APP_STORE_PRIVACY_ANSWERS.md`.
 - App Store submission copy is in `APP_STORE_METADATA.md`.
